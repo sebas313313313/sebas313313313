@@ -141,6 +141,18 @@ y consultas para aplicaciones web y móviles.
     Verificar insignia en Credly
   </a>
 </p>
+<p>
+  <img
+    src="./assets/data-science-python.png"
+    alt="Data Science Essentials With Python — Cisco Networking Academy"
+    width="150"
+  />
+</p>
+
+<p>
+  <strong>Data Science Essentials With Python</strong><br />
+  Cisco Networking Academy
+</p>
 
 ## Disponibilidad
 
