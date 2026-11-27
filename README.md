@@ -115,6 +115,33 @@ y consultas para aplicaciones web y móviles.
 - Dashboards y visualización de información.
 - Trazabilidad de cultivos e integración de datos de sensores.
 
+  <h2>Certificaciones e insignias</h2>
+
+<a href="https://www.credly.com/badges/13cf5773-daa7-48ef-ad09-87cf8edc5f8d">
+  <img
+    src="https://images.credly.com/size/340x340/images/242902b5-f527-42ad-865e-977c9e1b5b58/image.png"
+    alt="Insignia Ethical Hacker de Cisco"
+    width="150"
+    height="150"
+  />
+</a>
+
+<p>
+  <strong>Ethical Hacker — Cisco Networking Academy</strong><br />
+  Emitida el 11 de febrero de 2025.
+</p>
+
+<p>
+  Formación en evaluación de vulnerabilidades, pruebas de penetración
+  y elaboración de informes con recomendaciones de mitigación.
+</p>
+
+<p>
+  <a href="https://www.credly.com/badges/13cf5773-daa7-48ef-ad09-87cf8edc5f8d">
+    Verificar insignia en Credly
+  </a>
+</p>
+
 ## Disponibilidad
 
 Interesado en oportunidades de desarrollo **full stack, frontend y móvil**,
