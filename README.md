@@ -136,18 +136,6 @@ y consultas para aplicaciones web y móviles.
   y elaboración de informes con recomendaciones de mitigación.
 </p>
 
-<p>
-  <a href="https://www.credly.com/badges/13cf5773-daa7-48ef-ad09-87cf8edc5f8d">
-    Verificar insignia en Credly
-  </a>
-</p>
-<p>
-  <img
-    src="./assets/data-science-python.png"
-    alt="Data Science Essentials With Python — Cisco Networking Academy"
-    width="150"
-  />
-</p>
 
 <p>
   <strong>Data Science Essentials With Python</strong><br />
