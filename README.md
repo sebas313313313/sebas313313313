@@ -1,29 +1,129 @@
-<h1 align="center">Hi 👋, I'm Sebas :)</h1>
-<h3 align="center">A passionate frontend developer from Colombia</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sebas313313313&label=Profile%20views&color=0e75b6&style=flat" alt="sebas313313313" /> </p>
+<h1 align="center">Jhon Sebastián Potosí Campo</h1>
 
 <p align="center">
-  <img alig src="https://github-profile-trophy.vercel.app/?username=ryo-ma&column=6&rank=AAA,AA,A,B,C" />
+  <strong>Desarrollador de software | Full Stack | Web y móvil</strong>
 </p>
 
+<p align="center">Popayán, Colombia</p>
 
-- 🌱 I’m currently learning **Software Development and Computer Security**
-
-- 📫 How to reach me **potosliping8@gmail.com**
-
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/ww.sebass" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="ww.sebass" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.linkedin.com/in/sebastian1060/">
+    <img
+      src="https://skillicons.dev/icons?i=linkedin"
+      height="36"
+      alt="LinkedIn"
+    />
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:potosliping8@gmail.com">
+    <img
+      src="https://skillicons.dev/icons?i=gmail"
+      height="36"
+      alt="Correo electrónico"
+    />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>  </a>  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> </a> </p>
+---
 
+## Sobre mí
 
+Soy desarrollador de software, tecnólogo en Análisis y Desarrollo de
+Software y estudiante de Ingeniería de Sistemas.
 
+Desarrollo aplicaciones web y móviles, trabajando tanto en las interfaces
+de usuario como en las APIs REST, la lógica de negocio y las bases de datos.
 
+Mi experiencia incluye plataformas con múltiples roles, trazabilidad
+agrícola, dashboards e integración de datos de sensores. También participo
+en el despliegue de aplicaciones y cambios de bases de datos a producción.
 
+Me interesa construir soluciones útiles, mejorar la calidad del código
+y seguir creciendo mediante el trabajo en equipo.
 
+## Tecnologías
+
+### Frontend
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,bootstrap,vite&perline=7"
+    alt="React, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap y Vite"
+  />
+</p>
+
+Interfaces responsive, componentes reutilizables, consumo de APIs REST
+y funcionalidades según roles de usuario.
+
+### Desarrollo móvil y multiplataforma
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=flutter,dart&perline=6"
+    alt="Flutter y Dart"
+  />
+</p>
+
+Aplicaciones web y móviles con Flutter, integración de servicios,
+persistencia local y carga de evidencias fotográficas.
+Experiencia adicional en mantenimiento de aplicaciones con React Native.
+
+### Backend
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=nodejs,express,java,spring,php,laravel&perline=6"
+    alt="Node.js, Express, Java, Spring, PHP y Laravel"
+  />
+</p>
+
+Desarrollo e integración de APIs REST, autenticación, lógica de negocio
+y conexión con bases de datos.
+
+### Bases de datos
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=postgres,mongodb,mysql&perline=6"
+    alt="PostgreSQL, MongoDB y MySQL"
+  />
+</p>
+
+Trabajo con bases de datos relacionales y documentales, modelado de datos
+y consultas para aplicaciones web y móviles.
+
+### Herramientas y despliegue
+
+<p>
+  <img
+    src="https://skillicons.dev/icons?i=git,gitlab,github,aws,linux,figma&perline=6"
+    alt="Git, GitLab, GitHub, AWS, Linux y Figma"
+  />
+</p>
+
+- Control de versiones y colaboración con Git y GitLab.
+- Seguimiento de tareas con Jira y trabajo por sprints.
+- Participación en despliegues de frontend, backend y bases de datos.
+- Uso de AWS EC2, S3 y RDS en procesos de despliegue.
+
+## Áreas de experiencia
+
+- Desarrollo full stack con MongoDB, Express, React y Node.js.
+- Aplicaciones multiplataforma con Flutter y Dart.
+- Servicios backend con Java/Spring Boot y PHP/Laravel.
+- Plataformas con gestión de usuarios y roles.
+- Dashboards y visualización de información.
+- Trazabilidad de cultivos e integración de datos de sensores.
+
+## Disponibilidad
+
+Interesado en oportunidades de desarrollo **full stack, frontend y móvil**,
+en modalidad presencial, híbrida o remota.
+
+Disponibilidad laboral diurna y formación universitaria en jornada nocturna.
+
+## Contacto
+
+[LinkedIn](https://www.linkedin.com/in/sebastian1060/)
+&nbsp; · &nbsp;
+[Correo electrónico](mailto:potosliping8@gmail.com)
